@@ -1,0 +1,151 @@
+2026-12-06 15:58:01.525 INFO  [restartedMain] com.tka.Amz437Application - Starting Amz437Application using Java 17.0.12 with PID 3656 (C:\Users\Rutuja\Downloads\AMZ_437 (1)\AMZ_437\target\classes started by Rutuja in C:\Users\Rutuja\Downloads\AMZ_437 (1)\AMZ_437)
+2026-12-06 15:58:01.532 DEBUG [restartedMain] com.tka.Amz437Application - Running with Spring Boot v4.0.10, Spring v7.0.11
+2026-12-06 15:58:01.534 INFO  [restartedMain] com.tka.Amz437Application - No active profile set, falling back to 1 default profile: "default"
+2026-12-06 15:58:01.863 INFO  [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-06 15:58:01.865 INFO  [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-06 15:58:03.496 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06 15:58:03.626 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 113 ms. Found 5 JPA repository interfaces.
+2026-12-06 15:58:05.176 INFO  [restartedMain] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-12-06 15:58:05.205 INFO  [restartedMain] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-06 15:58:05.209 INFO  [restartedMain] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-06 15:58:05.210 INFO  [restartedMain] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-06 15:58:05.638 INFO  [restartedMain] o.apache.jasper.servlet.TldScanner - At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+2026-12-06 15:58:05.662 INFO  [restartedMain] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3795 ms
+2026-12-06 15:58:06.143 INFO  [restartedMain] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-06 15:58:06.388 INFO  [restartedMain] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.25.Final
+2026-12-06 15:58:07.899 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06 15:58:08.024 INFO  [restartedMain] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-06 15:58:09.560 INFO  [restartedMain] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3fd5dde3
+2026-12-06 15:58:09.566 INFO  [restartedMain] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-06 15:58:09.993 INFO  [restartedMain] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/amazoncdb2?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: amazoncdb2/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-06 15:58:13.845 INFO  [restartedMain] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06 15:58:16.040 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06 15:58:16.393 INFO  [restartedMain] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-06 15:58:18.822 INFO  [restartedMain] c.t.s.impl.AmzChatbotServiceImpl - Chatbot started (AI phrasing disabled - rule based answers)
+2026-12-06 15:58:19.016 INFO  [restartedMain] o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page template: index
+2026-12-06 15:58:20.144 INFO  [restartedMain] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-12-06 15:58:20.195 INFO  [restartedMain] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-12-06 15:58:20.211 INFO  [restartedMain] com.tka.Amz437Application - Started Amz437Application in 19.821 seconds (process running for 21.896)
+2026-12-06 15:58:20.985 INFO  [restartedMain] com.tka.config.DataInitializer - Admin account created: admin@amz.com
+2026-12-06 15:58:21.089 INFO  [restartedMain] com.tka.config.DataInitializer - Demo products inserted
+2026-12-06 15:58:42.887 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-06 15:58:42.888 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-12-06 15:58:42.891 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-12-06 15:58:43.384 WARN  [http-nio-8080-exec-1] o.a.c.util.SessionIdGeneratorBase - Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [259] milliseconds.
+2026-12-06 16:00:13.929 INFO  [http-nio-8080-exec-10] com.tka.service.impl.AmzServiceImpl - New customer registered: id=2, email=rutuja@gmail.com
+2026-12-06 16:00:25.205 WARN  [http-nio-8080-exec-2] com.tka.service.impl.AmzServiceImpl - Failed login attempt for email: rutuja@gmail.com
+2026-12-06 16:00:38.272 INFO  [http-nio-8080-exec-8] com.tka.service.impl.AmzServiceImpl - Customer logged in: id=2, role=CUSTOMER
+2026-12-06 16:00:38.397 DEBUG [http-nio-8080-exec-7] c.t.s.impl.AmzProductServiceImpl - Product search keyword='', category='null', sort='null' -> 5 result(s)
+2026-12-06 16:00:49.018 INFO  [http-nio-8080-exec-8] com.tka.aop.AmzLoggingAspect - [START]   AmzCartServiceImpl.addToCart (userId=2, productId=1)
+2026-12-06 16:00:49.084 INFO  [http-nio-8080-exec-8] com.tka.aop.AmzLoggingAspect - [SUCCESS] AmzCartServiceImpl.addToCart (userId=2, productId=1) completed in 63 ms
+2026-12-06 16:00:56.569 INFO  [http-nio-8080-exec-7] c.t.service.impl.AmzOrderServiceImpl - Order placed: orderNumber=AMZ20261206-2BZMM5, userId=2, items=1, total=54999.0, payment=COD
+2026-12-06 16:01:01.525 DEBUG [http-nio-8080-exec-10] c.t.s.impl.AmzProductServiceImpl - Product search keyword='', category='null', sort='null' -> 5 result(s)
+2026-12-06 16:01:11.969 DEBUG [http-nio-8080-exec-5] c.t.s.impl.AmzChatbotServiceImpl - Chatbot question (userId=2): Show my cart
+2026-12-06 16:01:16.406 DEBUG [http-nio-8080-exec-8] c.t.s.impl.AmzChatbotServiceImpl - Chatbot question (userId=2): Track my order
+2026-12-06 16:01:21.735 INFO  [http-nio-8080-exec-6] com.tka.controller.AmzController - Customer logged out: id=2
+2026-12-06 16:02:04.353 INFO  [File Watcher] o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 74 class path changes (0 additions, 74 deletions, 0 modifications)
+2026-12-06 16:02:04.423 INFO  [Thread-1] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-06 16:02:04.432 INFO  [tomcat-shutdown] o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8080"]
+2026-12-06 16:02:04.989 INFO  [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-12-06 16:02:04.990 INFO  [Thread-1] o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2026-12-06 16:02:05.336 INFO  [Thread-1] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06 16:02:05.350 INFO  [Thread-1] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-06 16:02:05.420 INFO  [Thread-1] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-06 16:02:53.820 INFO  [restartedMain] com.tka.Amz437Application - Starting Amz437Application using Java 17.0.12 with PID 3656 (C:\Users\Rutuja\Downloads\AMZ_437 (1)\AMZ_437\target\classes started by Rutuja in C:\Users\Rutuja\Downloads\AMZ_437 (1)\AMZ_437)
+2026-12-06 16:02:53.821 DEBUG [restartedMain] com.tka.Amz437Application - Running with Spring Boot v4.0.10, Spring v7.0.11
+2026-12-06 16:02:53.821 INFO  [restartedMain] com.tka.Amz437Application - No active profile set, falling back to 1 default profile: "default"
+2026-12-06 16:02:54.189 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06 16:02:54.230 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 34 ms. Found 5 JPA repository interfaces.
+2026-12-06 16:02:54.957 INFO  [restartedMain] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-12-06 16:02:54.964 INFO  [restartedMain] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-06 16:02:54.965 INFO  [restartedMain] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-06 16:02:59.405 INFO  [restartedMain] o.apache.jasper.servlet.TldScanner - At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+2026-12-06 16:02:59.411 INFO  [restartedMain] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 5579 ms
+2026-12-06 16:02:59.500 INFO  [restartedMain] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-06 16:03:01.763 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06 16:03:01.771 INFO  [restartedMain] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2026-12-06 16:03:06.174 INFO  [restartedMain] com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4b313ecd
+2026-12-06 16:03:06.175 INFO  [restartedMain] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2026-12-06 16:03:07.334 INFO  [restartedMain] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/amazoncdb2?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: amazoncdb2/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-06 16:03:08.946 INFO  [restartedMain] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06 16:03:11.416 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06 16:03:11.777 INFO  [restartedMain] c.t.s.impl.AmzChatbotServiceImpl - Chatbot started (AI phrasing disabled - rule based answers)
+2026-12-06 16:03:11.881 INFO  [restartedMain] o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page template: index
+2026-12-06 16:03:12.415 INFO  [restartedMain] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-12-06 16:03:12.422 INFO  [restartedMain] com.tka.Amz437Application - Started Amz437Application in 18.718 seconds (process running for 314.106)
+2026-12-06 16:03:12.494 INFO  [restartedMain] o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2026-12-06 16:03:15.049 INFO  [RMI TCP Connection(8)-127.0.0.1] o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2026-12-06 16:03:15.050 INFO  [RMI TCP Connection(8)-127.0.0.1] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-06 16:03:15.120 INFO  [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-12-06 16:03:15.144 INFO  [RMI TCP Connection(8)-127.0.0.1] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06 16:03:15.148 INFO  [RMI TCP Connection(8)-127.0.0.1] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2026-12-06 16:03:15.161 INFO  [RMI TCP Connection(8)-127.0.0.1] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2026-12-06 16:03:44.636 INFO  [restartedMain] com.tka.Amz437Application - Starting Amz437Application using Java 17.0.12 with PID 1720 (C:\Users\Rutuja\Downloads\AMZ_437 (1)\AMZ_437\target\classes started by Rutuja in C:\Users\Rutuja\Downloads\AMZ_437 (1)\AMZ_437)
+2026-12-06 16:03:44.644 DEBUG [restartedMain] com.tka.Amz437Application - Running with Spring Boot v4.0.10, Spring v7.0.11
+2026-12-06 16:03:44.646 INFO  [restartedMain] com.tka.Amz437Application - No active profile set, falling back to 1 default profile: "default"
+2026-12-06 16:03:45.022 INFO  [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-06 16:03:45.022 INFO  [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-06 16:03:46.881 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06 16:03:47.053 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 138 ms. Found 5 JPA repository interfaces.
+2026-12-06 16:03:48.961 INFO  [restartedMain] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-12-06 16:03:48.994 INFO  [restartedMain] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-06 16:03:49.002 INFO  [restartedMain] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-06 16:03:49.002 INFO  [restartedMain] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-06 16:03:49.457 INFO  [restartedMain] o.apache.jasper.servlet.TldScanner - At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+2026-12-06 16:03:49.474 INFO  [restartedMain] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 4451 ms
+2026-12-06 16:03:49.945 INFO  [restartedMain] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-06 16:03:50.083 INFO  [restartedMain] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.25.Final
+2026-12-06 16:03:51.304 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06 16:03:51.388 INFO  [restartedMain] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-06 16:03:52.021 INFO  [restartedMain] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2c215c4b
+2026-12-06 16:03:52.027 INFO  [restartedMain] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-06 16:03:52.261 INFO  [restartedMain] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/amazoncdb2?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: amazoncdb2/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-06 16:03:55.161 INFO  [restartedMain] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06 16:03:55.484 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06 16:03:56.214 INFO  [restartedMain] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-06 16:03:59.022 INFO  [restartedMain] c.t.s.impl.AmzChatbotServiceImpl - Chatbot started (AI phrasing disabled - rule based answers)
+2026-12-06 16:03:59.223 INFO  [restartedMain] o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page template: index
+2026-12-06 16:04:00.589 INFO  [restartedMain] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-12-06 16:04:00.632 INFO  [restartedMain] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-12-06 16:04:00.643 INFO  [restartedMain] com.tka.Amz437Application - Started Amz437Application in 17.24 seconds (process running for 18.767)
+2026-12-06 16:10:38.918 INFO  [RMI TCP Connection(10)-127.0.0.1] o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2026-12-06 16:10:38.924 INFO  [RMI TCP Connection(10)-127.0.0.1] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-06 16:10:38.929 INFO  [tomcat-shutdown] o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8080"]
+2026-12-06 16:10:39.037 INFO  [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-12-06 16:10:39.043 INFO  [RMI TCP Connection(10)-127.0.0.1] o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2026-12-06 16:10:39.063 INFO  [RMI TCP Connection(10)-127.0.0.1] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06 16:10:39.071 INFO  [RMI TCP Connection(10)-127.0.0.1] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-06 16:10:39.095 INFO  [RMI TCP Connection(10)-127.0.0.1] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

@@ -1,0 +1,7 @@
+/* Payment page */
+.pay-box { max-width: 520px; margin: 0 auto; }
+.pay-box .amount { font-size: 26px; font-weight: bold; color: #b12704; }
+.pay-box .row { display: flex; gap: 12px; }
+.pay-box .row > div { flex: 1; }
+.pay-box .demo-note { background: #fff8e1; border: 1px solid #ffe08a; padding: 10px; border-radius: 6px; font-size: 13px; margin-bottom: 15px; }
+.pay-box button { width: 100%; padding: 13px; font-weight: bold; }

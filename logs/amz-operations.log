@@ -1,0 +1,2 @@
+2026-12-06 16:00:49.018 INFO  [http-nio-8080-exec-8] com.tka.aop.AmzLoggingAspect - [START]   AmzCartServiceImpl.addToCart (userId=2, productId=1)
+2026-12-06 16:00:49.084 INFO  [http-nio-8080-exec-8] com.tka.aop.AmzLoggingAspect - [SUCCESS] AmzCartServiceImpl.addToCart (userId=2, productId=1) completed in 63 ms

@@ -1,0 +1,9 @@
+/* Product details page */
+.details-card { display: flex; gap: 35px; flex-wrap: wrap; }
+.details-card .image { flex: 1 1 320px; text-align: center; }
+.details-card .image img { max-width: 100%; max-height: 360px; object-fit: contain; }
+.details-card .info { flex: 1 1 320px; }
+.details-card .info .price { font-size: 28px; }
+.details-card .description { line-height: 1.6; color: #333; }
+.details-card .buttons { margin-top: 20px; }
+.details-card .buttons form { display: inline; }

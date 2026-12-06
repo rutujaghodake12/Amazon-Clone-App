@@ -1,0 +1,10 @@
+/* Admin dashboard */
+.admin-page { max-width: 1200px; }
+.stats { display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 20px; }
+.stats .stat { flex: 1 1 160px; background: white; border-radius: 8px; padding: 18px; text-align: center; }
+.stats .stat strong { display: block; font-size: 28px; color: #232f3e; }
+.thumb { width: 50px; height: 50px; object-fit: contain; }
+.admin-page form { display: inline; }
+.admin-page .btn { padding: 6px 14px; font-size: 13px; }
+.section-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+.num { text-align: right; }

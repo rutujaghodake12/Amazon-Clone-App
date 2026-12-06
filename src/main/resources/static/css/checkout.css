@@ -1,0 +1,8 @@
+/* Checkout */
+.item { display: flex; justify-content: space-between; padding: 15px 0; border-bottom: 1px solid #ddd; }
+.item h3 { margin: 0 0 5px; }
+.total { font-size: 22px; font-weight: bold; text-align: right; margin-top: 20px; }
+.payment { margin-top: 25px; padding: 20px; background: #f7fafa; border-radius: 6px; }
+.payment label { display: block; margin: 15px 0; font-weight: normal; }
+.payment input[type=radio] { margin-right: 8px; }
+.place-btn { margin-top: 15px; font-weight: bold; padding: 13px 25px; }

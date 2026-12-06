@@ -1,0 +1,136 @@
+/* ===== Shared styles for all AMZ pages ===== */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eaeded;
+    color: #111;
+}
+
+a { color: #007185; }
+
+/* ---------- navbar ---------- */
+.navbar {
+    background: #131921;
+    color: white;
+    padding: 14px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.navbar .logo {
+    color: #ff9900;
+    font-size: 27px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.navbar .nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 15px;
+}
+.navbar .nav-links a:hover { color: #febd69; }
+.navbar .hello { color: #febd69; margin-left: 18px; font-size: 14px; }
+.cart-badge {
+    background: #ff9900;
+    color: #111;
+    border-radius: 10px;
+    padding: 1px 7px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-left: 3px;
+}
+
+/* ---------- layout ---------- */
+.page {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+.card {
+    background: white;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+h2 { color: #232f3e; margin-top: 0; }
+
+/* ---------- messages ---------- */
+.alert {
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin: 0 0 15px;
+    font-weight: bold;
+}
+.alert-success { background: #e6f4ea; color: #067d62; border: 1px solid #b7dfc5; }
+.alert-error   { background: #fdecea; color: #b12704; border: 1px solid #f5c2bd; }
+
+/* ---------- buttons ---------- */
+.btn {
+    display: inline-block;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    color: #111;
+    background: #ffd814;
+}
+.btn:hover { filter: brightness(0.95); }
+.btn-orange { background: #ffa41c; }
+.btn-light  { background: #e7e9ec; }
+.btn-danger { background: #cc0c39; color: white; }
+.btn[disabled], .btn:disabled { background: #ddd; color: #888; cursor: not-allowed; }
+
+/* ---------- forms ---------- */
+label { display: block; font-weight: bold; margin-top: 10px; }
+input[type=text], input[type=email], input[type=password], input[type=number],
+input[type=tel], textarea, select {
+    width: 100%;
+    padding: 11px;
+    margin: 6px 0 12px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+/* ---------- tables ---------- */
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { padding: 10px 12px; border: 1px solid #ddd; text-align: left; font-size: 14px; }
+th { background: #f3f3f3; }
+.table-wrap { overflow-x: auto; }
+
+/* ---------- status badges ---------- */
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    background: #e7e9ec;
+    color: #333;
+}
+.badge-PLACED, .badge-PENDING   { background: #fff3cd; color: #8a6d00; }
+.badge-SHIPPED                  { background: #d6e9ff; color: #0b5cad; }
+.badge-DELIVERED, .badge-PAID   { background: #d4edda; color: #1d6b2f; }
+.badge-CANCELLED, .badge-UNPAID { background: #f8d7da; color: #9c1c28; }
+.badge-REFUND_INITIATED         { background: #e2d9f3; color: #51338a; }
+
+.price { color: #b12704; font-weight: bold; }
+.muted { color: #666; }
+.stock-ok  { color: #067d62; font-weight: bold; }
+.stock-low { color: #c45500; font-weight: bold; }
+.stock-out { color: #b12704; font-weight: bold; }
+
+.footer {
+    text-align: center;
+    color: #666;
+    font-size: 13px;
+    padding: 25px 10px 90px;
+}

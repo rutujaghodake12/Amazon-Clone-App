@@ -1,0 +1,13 @@
+/* Login + Register pages */
+.auth-box {
+    width: 380px;
+    max-width: 92%;
+    margin: 50px auto;
+    padding: 25px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+.auth-box h2 { text-align: center; }
+.auth-box button { width: 100%; padding: 12px; border-radius: 5px; }
+.auth-box .hint { font-size: 12px; color: #666; margin-top: -6px; }

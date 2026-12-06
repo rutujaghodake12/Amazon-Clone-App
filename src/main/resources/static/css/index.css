@@ -1,0 +1,24 @@
+/* Home page */
+.hero {
+    background: white;
+    margin: 25px;
+    padding: 70px 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+.hero h1 { color: #232f3e; }
+.hero p  { color: #555; }
+.hero .btn { margin: 10px; padding: 12px 25px; border-radius: 5px; }
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 0 25px 25px;
+}
+.features div {
+    flex: 1 1 200px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}

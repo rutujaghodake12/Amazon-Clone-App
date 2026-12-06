@@ -1,0 +1,3 @@
+/* Error page */
+.error-box { text-align: center; padding: 60px 20px; }
+.error-box .code { font-size: 70px; font-weight: bold; color: #ff9900; margin: 0; }
